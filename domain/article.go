@@ -7,6 +7,6 @@ type Article struct {
 	Title       string
 	Description string
 	Link        string
-	Published   time.Time
+	Published   *time.Time
 	FeedTitle   string
 }
