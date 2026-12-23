@@ -1,0 +1,8 @@
+github.com/look-at-that/go-news/domain v0.0.3 h1:264Vy1L/N4JaQJtuhohlFIhT7M46PuLE7p88GOzdXo0=
+github.com/look-at-that/go-news/domain v0.0.3/go.mod h1:XS7HCGi8Zf7VCJpeexB2GQB8f62wE7bxsCQHQX6GgVA=
+github.com/look-at-that/go-news/storage v0.0.1 h1:dsyqECHTYaNIx85aedPH1o+rOTgdbNnbeQAxy9dYz2g=
+github.com/look-at-that/go-news/storage v0.0.1/go.mod h1:7AywUc8RJCLv0RUB+zcmOTiqKezMCn3LX4aNjfGu408=
+go.etcd.io/bbolt v1.5.1 h1:v4da8N7R61m6hI4G2EsIU+ulvUSwtYwH9KYUuQZMX+U=
+go.etcd.io/bbolt v1.5.1/go.mod h1:wJ+gvLWjH/eyjGJU4UIt+a8xdTsqv5uk8W8XrutjDN8=
+golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
+golang.org/x/sys v0.51.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
